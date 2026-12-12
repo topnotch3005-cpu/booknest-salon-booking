@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  /* Backgrounds */
+  --bg-primary: hsl(35, 45%, 97%);
+  --bg-secondary: hsl(32, 48%, 92%);
+  --bg-card: hsl(32, 49%, 90%);
+  --bg-transparent: hsla(32, 45%, 95%, .2);
+
+  /* Brand */
+  --primary: hsl(34, 58%, 52%);
+  --primary-hover: hsl(32, 62%, 43%);
+  --accent-light: hsl(37, 65%, 85%);
+
+  /* Typography */
+  --text-primary: hsl(20, 8%, 13%);
+  --text-secondary: hsl(25, 8%, 40%);
+
+  /* Borders */
+  --border: hsl(30, 25%, 87%);
+
+  /* Footer */
+  --footer-bg: hsl(20, 9%, 12%);
+  --footer-text: hsl(35, 30%, 92%);
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+.active article{
+    hr{
+        width: 100%;
+    }
+    >a{
+        font-weight: bold;
+    }
+}
+.active .adminNav{
+    background-color: var(--primary);
+    color: black;
+    a{
+    font-weight: 500;
+    }
+}
