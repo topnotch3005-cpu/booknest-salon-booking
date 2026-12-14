@@ -33,7 +33,7 @@ function ServiceList(){
                     <div className="h-[150px] lg:w-[70%] bg-blue-100 overflow-hidden">
                             <img className="h-full w-full" src={`${import.meta.env.VITE_API__URL}/uploads/${service.image}`} alt={service.name} />
                     </div>
-                    <div className="flex flex-col p-2 flex-1">
+                    <div className="flex flex-col p-2 flex-1 lg:flex-initial">
                     <p className="font-bold">{service.name}</p>
                     <a>{service.description}</a>
                     <Link to="/form" className="h-full mt-auto flex items-end">
