@@ -32,7 +32,7 @@ function Form(){
     const [serviceId, setServiceId] = useState<string>("")
     const[date, setDate] = useState<Date | undefined>(undefined);
 
-    const[updoaded, setUploaded] = useState<string>("successful");
+    const[updoaded, setUploaded] = useState<string>("");
     const[slotTime, setSlotTime] = useState(slotsTime)
 
     const{ slot, setSlot} = useContext(slotContext)

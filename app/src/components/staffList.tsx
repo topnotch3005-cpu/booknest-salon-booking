@@ -37,7 +37,7 @@ function StaffList(){
         </div>
         {filterList.length === 0 && <div className="flex justify-center items-center">
             <a className="text-2xl">No Staff available</a></div>}
-         <section className="grid grid-cols-[repeat(auto-fit,minmax(120px,180px))] lg:grid-cols-[repeat(auto-fit,minmax(250px,320px))] gap-2 lg:gap-8 w-[100%] justify-center p-2 lg:p-8">
+         <section className="grid grid-cols-[repeat(auto-fit,minmax(120px,1fr))] lg:grid-cols-[repeat(auto-fit,minmax(250px,320px))] gap-2 lg:gap-8 w-[100%] justify-center p-2 lg:p-8">
                 {filterList.map(staff =>(
                     <article className={`flex flex-col gap-2 shadow-xl rounded-[12px] overflow-hidden rounded-[8px] p-2 lg:p-4 
                     ${slot?.staff === staff.name ? "bg-[var(--primary)] border-[var(--primary-hover)] border-[2px]" : "bg-[var(--bg-card)] border-[var(--primary-hover)] border-[2px]"}`}
